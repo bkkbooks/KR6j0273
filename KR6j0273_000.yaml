@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0273/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 攝無礙大悲心大陀羅尼經計一法中出無量義南方滿願補陀落海會五部諸尊等弘誓力方位及威儀形色執持三摩耶幖幟曼荼羅儀軌
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T20/T20n1067.xml
+    old_id: T20n1067
+hash: sha256:3176e5e2cb7e50a2f4325a10ec60d25ad41dde211138d0aeb88a4aeeb619eb17

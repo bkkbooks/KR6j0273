@@ -1,0 +1,56 @@
+canonical_identifier: bkk:krp/KR6j0273/T/v1
+canonical_location: https://kanripo.org/bkk/KR6j0273/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 攝無礙大悲心大陀羅尼經計一法中出無量義南方滿願補陀落海會五部諸尊等弘誓力方位及威儀形色執持三摩耶幖幟曼荼羅儀軌
+  identifiers:
+    krp: KR6j0273
+    cbeta: T20n1067
+    cbeta_old_id: T20n1067
+    authorityid: CA0002939
+    json_key: T1067
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T20/T20n1067.xml
+    old_id: T20n1067
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0273_000-T.yaml, hash: 'sha256:3176e5e2cb7e50a2f4325a10ec60d25ad41dde211138d0aeb88a4aeeb619eb17'}
+  - {seq: 1, filename: KR6j0273_001-T.yaml, hash: 'sha256:3b1e5d74796b04301d1d4146d7f57769d708bdfbefcaeb1578c6822bbaa6b5d5'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6j0273_000-T.markers.yaml, hash: 'sha256:8e0ebe0ad1c0c9039f93bd413f3379c25a2c292a394d767d6dd20a52cb24e94c'}
+  - {seq: 1, role: markers, filename: assets/KR6j0273_001-T.markers.yaml, hash: 'sha256:5d8c32a93ca22cf87f46c447fa64725c7243070b4e756e8b9e8db671d118e841'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0273_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 7448
+  label: '攝無礙大悲心大陀羅尼經計一
+
+    法中出無量義南方滿願補陀落
+
+    海會五部諸尊等弘誓力方位及
+
+    威儀形色執持三摩耶幖幟曼荼
+
+    羅儀軌但呪讚及作法宜視大儀軌內'
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0273_T_001-mulu-1
+    span:
+    - body
+    - 355
+    - 355
+  label: 五部尊法
+  type: mulu
+  level: 1
+hash: sha256:207593b12e7af699f2753db8dccc955edb608c430e3971b8c524f19df1e2f9d6
